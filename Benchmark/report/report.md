@@ -175,3 +175,5 @@ Total Test time (real) = 6.42 sec
 а также от режима сборки программы.
 
 Все 8 тестов выполнены успешно.
+
+Коммит с кодом: https://github.com/lisovayaA/aip-alina/commit/3c768b35188de065ebe784cb8d3dca2c8cea8935
